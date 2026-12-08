@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-backup-application — CLI over profile-driven backups.
 //!
 //! Commands:
