@@ -487,7 +487,7 @@ mod tests {
 
     #[test]
     fn tar_backup_and_restore_e2e() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let root = tmpdir("e2e");
         let src = root.join("src");
         let dst = root.join("dst");
@@ -529,7 +529,7 @@ mod tests {
 
     #[test]
     fn rsync_backup_e2e() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let root = tmpdir("rsync");
         let src = root.join("src");
         let dst = root.join("dst");
