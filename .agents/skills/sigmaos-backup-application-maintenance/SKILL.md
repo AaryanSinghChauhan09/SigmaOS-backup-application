@@ -1,6 +1,6 @@
 ---
 name: sigmaos-backup-application-maintenance
-description: Maintain SigmaOS-backup-application (system): Backup Application
+description: "Maintain SigmaOS-backup-application (system): Backup Application"
 ---
 
 # SigmaOS-backup-application Maintenance & Parity Skill
