@@ -4,7 +4,7 @@ Backup Application
 
 ## Overview
 
-`SigmaOS-backup-application` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-backup-application` — Backup Application. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
