@@ -7,7 +7,7 @@ description = "Backup Application"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-backup-application"]
 depends_on = []
 
 [maturity]
