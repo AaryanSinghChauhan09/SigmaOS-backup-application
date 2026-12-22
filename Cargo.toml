@@ -3,7 +3,7 @@ name = "SigmaOS-backup-application"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS backup-application component - desktop_applications"
+description = "Profile-driven backup/restore."
 
 [lib]
 name = "backup_application"
