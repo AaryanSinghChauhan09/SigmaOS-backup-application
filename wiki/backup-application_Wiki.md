@@ -4,7 +4,7 @@ Backup Application
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-backup-application`
 - **Maturity:** Implemented
 - **Language:** rust
 
