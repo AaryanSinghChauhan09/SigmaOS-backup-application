@@ -3,7 +3,7 @@ name = "SigmaOS-backup-application"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Backup Application"
+description = "Profile-driven backup/restore."
 upstream = []
 
 [contract]

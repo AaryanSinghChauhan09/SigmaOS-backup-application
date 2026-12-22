@@ -1,10 +1,10 @@
 # SigmaOS-backup-application
 
-Backup Application
+Profile-driven backup/restore.
 
 ## Overview
 
-`SigmaOS-backup-application` — Backup Application. It follows the fleet-wide
+`SigmaOS-backup-application` — Profile-driven backup/restore.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

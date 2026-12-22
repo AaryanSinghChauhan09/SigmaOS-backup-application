@@ -1,6 +1,6 @@
 # SigmaOS-backup-application Component Wiki
 
-Backup Application
+Profile-driven backup/restore.
 
 ## Component contract
 

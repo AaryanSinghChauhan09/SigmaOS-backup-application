@@ -1,6 +1,6 @@
 # SigmaOS-backup-application
 
-- **Description:** Backup Application
+- **Description:** Profile-driven backup/restore.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~837 non-empty LOC
 - **Tests:** `tests/` present

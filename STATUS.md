@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Backup Application
+- **Description:** Profile-driven backup/restore.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-backup-application` · Version `0.1.0` · Kind `desktop_applications` · Category `Desktop Applications`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

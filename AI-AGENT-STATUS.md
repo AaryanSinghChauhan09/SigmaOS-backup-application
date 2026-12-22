@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-backup-application
-- **Description:** Backup Application
+- **Description:** Profile-driven backup/restore.
 - **Implementation:** Rust — 3 source file(s), ~847 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
